@@ -1,1 +1,6 @@
-Welcome to the Shauna_Vronces wiki!
+# Journal
+* Journal Entry #1
+## Assignments
+* A1
+* A2 
+* A3
