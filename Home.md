@@ -1,6 +1,6 @@
 # Journal
 * Journal Entry #1
-## Assignments
+# Assignments
 * A1
 * A2 
 * A3
