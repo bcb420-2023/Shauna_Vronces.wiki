@@ -1,7 +1,7 @@
 # Journal Entries
-# [0 Journal Template]  
-# [1.1 Account Set-up] 
-# [Assignment 1]
+[0 Journal Template]  
+[1.1 Account Set-up] 
+[Assignment 1]
 
 # Assignments
 [A1]  
