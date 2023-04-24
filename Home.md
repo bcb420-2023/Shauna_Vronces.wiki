@@ -4,9 +4,9 @@
 [Assignment 1]
 
 # Assignments
-[A1]  
-[A2]  
-[A3]  
+[A1]()  
+[A2]()  
+[A3]() 
 
 # Insights!
 [Link to Insights!]
